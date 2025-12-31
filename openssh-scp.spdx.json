@@ -1,0 +1,956 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "comment": "This document was created by analyzing packages created during the build.",
+    "created": "2025-09-28T21:30:35Z",
+    "creators": [
+      "Tool: OpenEmbedded Core create-spdx.bbclass",
+      "Organization: OpenEmbedded ()",
+      "Person: N/A ()"
+    ],
+    "licenseListVersion": "3.14"
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "http://spdx.org/spdxdocs/openssh-scp-74c472b3-ad97-5922-b560-b90a39142fb6",
+  "externalDocumentRefs": [
+    {
+      "checksum": {
+        "algorithm": "SHA1",
+        "checksumValue": "508b8586a2c6e8f9c63e663b43ae014252374b62"
+      },
+      "externalDocumentId": "DocumentRef-recipe-openssh",
+      "spdxDocument": "http://spdx.org/spdxdocs/recipe-openssh-dd4ff61a-484b-5123-87bb-3e01690699c1"
+    },
+    {
+      "checksum": {
+        "algorithm": "SHA1",
+        "checksumValue": "c2c4cf76426fa8d6054ae60ebb949dee149963b8"
+      },
+      "externalDocumentId": "DocumentRef-dependency-recipe-glibc",
+      "spdxDocument": "http://spdx.org/spdxdocs/recipe-glibc-8ec5f1d4-204b-530d-8854-79bbb314d6d7"
+    }
+  ],
+  "files": [
+    {
+      "SPDXID": "SPDXRef-PackagedFile-openssh-scp-1",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e9854903abae777ea0036ba712b4ac4286139411"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "37811e6770c669e7a5d52be073b1bc72c867865d338846732cb5b7d533a0e375"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "fileName": "usr/bin/scp.openssh",
+      "fileTypes": [
+        "BINARY"
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ]
+    }
+  ],
+  "name": "openssh-scp",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-openssh-scp",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "hasFiles": [
+        "SPDXRef-PackagedFile-openssh-scp-1"
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT",
+      "licenseInfoFromFiles": [
+        "NOASSERTION"
+      ],
+      "name": "openssh-scp",
+      "packageFileName": "openssh-scp.tar.zst",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "c336f912b859f4fecf3c0c0f1cf29a3382725b0d"
+      },
+      "supplier": "Organization: OpenEmbedded ()",
+      "versionInfo": "9.6p1"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-Recipe-openssh",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-Package-openssh-scp"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-openssh-scp",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-PackagedFile-openssh-scp-1",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Package-openssh-scp"
+    },
+    {
+      "comment": "/usr/include/arpa/nameser.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2728",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/byteswap.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2511",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/confname.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2513",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/dirent.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16906",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/fcntl2.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-240",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/getopt_core.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-830",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/ioctl-types.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16921",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/poll2.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-239",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/sigaction.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16916",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/sockaddr.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2527",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/socket.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16884",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/socket_type.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16926",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/statvfs.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16859",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/stdint-uintn.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2541",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/stdio2-decl.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3021",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/stdio2.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3018",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/stdlib.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6022",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/string_fortified.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-466",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/strings_fortified.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-465",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/struct_stat.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-17556",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/syslog-decl.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2190",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/syslog.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2191",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-834",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/FILE.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3024",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/__sigset_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16936",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/__sigval_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6718",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/clockid_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4816",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/sig_atomic_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6716",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/siginfo_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-16946",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/sigset_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6717",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/struct_FILE.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3027",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/struct_iovec.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2194",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/struct_timespec.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4812",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/struct_timeval.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4811",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/struct_tm.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4815",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/types/time_t.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4813",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/unistd-decl.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-835",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/bits/unistd.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-829",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/ctype.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-18541",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/dirent.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3308",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/errno.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-5809",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/fcntl.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-207",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/fnmatch.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-665",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/grp.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2344",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/langinfo.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3365",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/libgen.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2089",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/linux/hdlc/ioctl.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/linux/if.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/locale.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-3355",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/netdb.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2697",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/netinet/in.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-5012",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/netinet/ip.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-9102",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/nl_types.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6751",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/pwd.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2375",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/resolv.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2679",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/signal.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6688",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/stdio.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2847",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/stdlib.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-5995",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/string.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-404",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/strings.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-324",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/ioctl.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2174",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/mman.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2177",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/poll.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-233",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/socket.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6266",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/stat.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-236",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/syslog.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2182",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/time.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4810",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/types.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-826",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/uio.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-2179",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/un.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-6267",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/sys/wait.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-825",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/time.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4775",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/unistd.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-630",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/include/wchar.h",
+      "relatedSpdxElement": "DocumentRef-dependency-recipe-glibc:SPDXRef-SourceFile-glibc-4556",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/lib/x86_64-meditux-linux/gcc/x86_64-meditux-linux/13.4.0/include/stdarg.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/lib/x86_64-meditux-linux/gcc/x86_64-meditux-linux/13.4.0/include/stddef.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/bits/stdint-intn.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/bits/stdint-uintn.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/csu/abi-note.c",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/csu/init.c",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/elf/elf.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/posix/bits/types.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/sysdeps/x86_64/crti.S",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/sysdeps/x86_64/crtn.S",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/glibc/2.39+git/sysdeps/x86_64/start.S",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/libgcc/13.4.0/libgcc/libgcc2.c",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/libgcc/13.4.0/libgcc/libgcc2.h",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/<built-in>",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/addr.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-308",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/addr.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-238",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/addrmatch.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-217",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/atomicio.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-42",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/atomicio.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-30",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/channels.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-92",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/fatal.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-124",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/log.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-299",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/log.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-117",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/match.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-318",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/match.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-190",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/misc.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-206",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/misc.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-72",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/<built-in>",
+      "relatedSpdxElement": "NOASSERTION",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/base64.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-817",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/bsd-closefrom.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-848",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/bsd-misc.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-832",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/bsd-misc.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-853",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/charclass.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-879",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/fmt_scaled.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-871",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/freezero.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-881",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/getopt.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-895",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/getopt_long.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-912",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/glob.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-839",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/glob.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-813",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/openbsd-compat.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-884",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/port-net.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-880",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/port-net.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-873",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/pwcache.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-891",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/recallocarray.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-863",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/strmode.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-811",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/strtonum.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-833",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/timingsafe_bcmp.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-829",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/vis.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-870",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/openbsd-compat/vis.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-831",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/platform-misc.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-128",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/platform.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-94",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/progressmeter.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-170",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/progressmeter.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-326",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/scp.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-290",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sftp-client.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-178",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sftp-client.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-106",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sftp-common.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-161",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sftp-common.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-171",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sftp-glob.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-270",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sshbuf-getput-basic.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-39",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sshbuf-misc.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-27",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sshbuf.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-93",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/sshbuf.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-104",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/ssherr.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-268",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/ssherr.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-296",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/utf8.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-65",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/utf8.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-57",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/xmalloc.c",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-89",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    },
+    {
+      "comment": "/usr/src/debug/openssh/9.6p1/xmalloc.h",
+      "relatedSpdxElement": "DocumentRef-recipe-openssh:SPDXRef-SourceFile-openssh-282",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-PackagedFile-openssh-scp-1"
+    }
+  ],
+  "spdxVersion": "SPDX-2.2"
+}
